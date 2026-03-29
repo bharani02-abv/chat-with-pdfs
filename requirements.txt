@@ -1,0 +1,4 @@
+Run:
+
+```bash
+pip freeze > requirements.txt
